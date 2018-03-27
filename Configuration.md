@@ -12,25 +12,6 @@ open the file **_ansible_engine_** in an editor and adjust these variables if ne
 
 All other variables are usually left **untouched** (unless you know what you are doing)!
 
-## ~/.bashrc
-
-add this to the bashrc of the user who will execute **ae**:
-
-(change AEINSTPATH if needed)
-
-~~~
-# call ansible engine
-AEINSTPATH=/opt/ansible-playbooks/splunk
-
-F_CALLAE(){
-        ARGS="$@"
-        #echo calling ae with $ARGS
-        (cd $AEINSTPATH;./ansible_engine $ARGS)
-}
-
-alias ansible_engine="F_CALLAE $@"
-~~~
-
 ## inventories/[environment]/
 |type|required|
 |:---|:---|
