@@ -9,7 +9,7 @@ That means:
 * the ansible-playbook in your default PATH is expected to be 1.9 (!!!!) (and not: 2.0) 
 * for all fully tested ansible v2 tasks a different binary is expected (means 2.0)
 
-The best way to achieve the above is installing ansible v1.9 from your linux distro repositories and ansible v2 from their official git (see topic [interim-task-until-full-ansible-v2-compatible](https://github.com/secure-diversITy/ansible_engine/wiki/Installation#interim-task-until-full-ansible-v2-compatible)
+The best way to achieve the above is installing ansible v1.9 from your linux distro repositories and ansible v2 from their official git (see topic [interim-task-until-full-ansible-v2-compatible](https://github.com/secure-diversITy/ansible_engine/wiki/Installation#interim-task-until-full-ansible-v2-compatible) )
 
 ## Basics
 
