@@ -34,6 +34,25 @@ git clone https://github.com/ansible/ansible.git
 git checkout stable-2.0
 ~~~
 
+## ~/.bashrc
+
+add this to the bashrc of the user who will execute **ae**:
+
+(change AEINSTPATH if needed)
+
+~~~
+# call ansible engine
+AEINSTPATH=/opt/ansible-playbooks/splunk
+
+F_CALLAE(){
+        ARGS="$@"
+        #echo calling ae with $ARGS
+        (cd $AEINSTPATH;./ansible_engine $ARGS)
+}
+
+alias ansible_engine="F_CALLAE $@"
+~~~
+
 ## Configuration
 
 Go on here: [Configuration](https://github.com/secure-diversITy/ansible_engine/wiki/Configuration)
