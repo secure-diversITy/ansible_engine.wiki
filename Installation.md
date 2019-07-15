@@ -6,8 +6,8 @@ At the moment ae (ansible_engine) is expecting a multi-ansible installation as I
 
 That means:
 
-* the ansible-playbook in your default PATH is expected to be 1.9 (!!!!) (and not: 2.0) 
-* for all fully tested ansible v2 tasks a different binary is expected (means 2.0)
+* the ansible-playbook in your default PATH is expected to be 1.9 (!!!!) (and not: 2.x) 
+* for all fully tested ansible v2 tasks a different binary is expected (means 2.x)
 
 The best way to achieve the above is installing ansible v1.9 from your linux distro repositories and ansible v2 from their official git (see topic [interim-task-until-full-ansible-v2-compatible](https://github.com/secure-diversITy/ansible_engine/wiki/Installation#interim-task-until-full-ansible-v2-compatible) )
 
@@ -33,7 +33,7 @@ download ansible-engine git (will setup ansible v2 in a different path):
 ~~~
 mkdir -p /opt/splunk/ansible-git
 git clone https://github.com/ansible/ansible.git
-git checkout stable-2.0
+git checkout stable-2.8
 ~~~
 
 ## ~/.bashrc
